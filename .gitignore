@@ -1,0 +1,11 @@
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/
+
+# secrets and local runtime files
+.env
+server.log
+site-cache/
+.cache/
+_research/
+.ignore
+*.zip

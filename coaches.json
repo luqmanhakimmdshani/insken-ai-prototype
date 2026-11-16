@@ -1,0 +1,695 @@
+[
+ {
+  "id": 1,
+  "name": "Shahila Binti Hakim",
+  "years": 14,
+  "skills": [
+   "Digital Marketing",
+   "Sales",
+   "Business Management"
+  ],
+  "region": "central"
+ },
+ {
+  "id": 2,
+  "name": "Mohd Zullutfi Bin Abd Razak",
+  "years": 14,
+  "skills": [
+   "Team Development",
+   "Business Model",
+   "Marketing"
+  ],
+  "region": "central"
+ },
+ {
+  "id": 3,
+  "name": "Jamil Bin Ismail",
+  "years": 15,
+  "skills": [
+   "Leadership",
+   "Operational Excellence",
+   "Business Management"
+  ],
+  "region": "central"
+ },
+ {
+  "id": 4,
+  "name": "Abd Azharee Bin Abdul Wahid",
+  "years": 22,
+  "skills": [
+   "Ecommerce",
+   "Business Planning",
+   "Retailing"
+  ],
+  "region": "central"
+ },
+ {
+  "id": 5,
+  "name": "Noorlihakie Bin Raja Husain",
+  "years": 16,
+  "skills": [
+   "Marketing & Sales",
+   "Customer Service",
+   "Negotiation Skill"
+  ],
+  "region": "central"
+ },
+ {
+  "id": 6,
+  "name": "Sh Zuraidah Binti Sy Ibrahim",
+  "years": 30,
+  "skills": [
+   "Certification",
+   "Market Research",
+   "Manufacturing Optimization"
+  ],
+  "region": "central"
+ },
+ {
+  "id": 7,
+  "name": "Maznah Binti Ariffin",
+  "years": 20,
+  "skills": [
+   "Start Up Entrepreneurship",
+   "Personal Branding",
+   "Business Management"
+  ],
+  "region": "central"
+ },
+ {
+  "id": 8,
+  "name": "Mohd Zamri Bin Aminuddin",
+  "years": 26,
+  "skills": [
+   "Sales (F2F)",
+   "Accounting",
+   "Writing"
+  ],
+  "region": "central"
+ },
+ {
+  "id": 9,
+  "name": "Dr. Sakinah Binti Salleh",
+  "years": 20,
+  "skills": [
+   "Marketing, sales and customer service",
+   "Leadership and time management",
+   "Problem solving"
+  ],
+  "region": "central"
+ },
+ {
+  "id": 10,
+  "name": "Nor Safinas Binti Abu Bakar",
+  "years": 21,
+  "skills": [
+   "Corporate Secretarial",
+   "Bookkeeping, Accounting & Finance",
+   "Tax"
+  ],
+  "region": "central"
+ },
+ {
+  "id": 11,
+  "name": "Rostam Effendi Bin Sardiman",
+  "years": 35,
+  "skills": [
+   "Business Development & Sales",
+   "Business Coaching",
+   "Coaching in Pitching"
+  ],
+  "region": "central"
+ },
+ {
+  "id": 12,
+  "name": "Hj Mustahidin Bin Hj Salim",
+  "years": 30,
+  "skills": [
+   "Sales and Dealers Development",
+   "After Sales Service",
+   "Marketing Services"
+  ],
+  "region": "central"
+ },
+ {
+  "id": 13,
+  "name": "Ritakamal Bin Sadiman",
+  "years": 30,
+  "skills": [
+   "Trainer",
+   "Business and Life Coach",
+   "Counsellor"
+  ],
+  "region": "central"
+ },
+ {
+  "id": 14,
+  "name": "Lily Sabrina Binti Md Saberi",
+  "years": 15,
+  "skills": [
+   "Strategic Management",
+   "Entrepreneurship / Start-Up & Scale-Up",
+   "Sales & Marketing"
+  ],
+  "region": "central"
+ },
+ {
+  "id": 15,
+  "name": "Zusuff Kan Bin Zainal Kan",
+  "years": 12,
+  "skills": [
+   "Business Model and Business Strategy",
+   "Design Thinking & Innovation Strategy",
+   "Negotiation & Pitching Skills"
+  ],
+  "region": "central"
+ },
+ {
+  "id": 16,
+  "name": "Syed Mohd Nazeri Bin Syed Kuning",
+  "years": 19,
+  "skills": [
+   "Accounting",
+   "Marketing",
+   "Business Development"
+  ],
+  "region": "central"
+ },
+ {
+  "id": 17,
+  "name": "Mohd Yusry Bin Mohamad Yusopp",
+  "years": 12,
+  "skills": [
+   "Business Model and Business Strategy",
+   "Design Thinking & Innovation Strategy",
+   "Game, Game-like & Gamification in Learning"
+  ],
+  "region": "central"
+ },
+ {
+  "id": 18,
+  "name": "Anja Juliah Binti Abu Bakar",
+  "years": 20,
+  "skills": [
+   "SOCIAL BUSINESS MODEL CANVAS",
+   "IMPACT MAPPING & MEASUREMENT",
+   "BUSINESS PRESENTATION & PICTHING"
+  ],
+  "region": "central"
+ },
+ {
+  "id": 19,
+  "name": "Anna Rosdijanti Binti Ahmad Rusdi",
+  "years": 8,
+  "skills": [
+   "TEACHING",
+   "ONLINE MARKETING",
+   "BUSINESS MANAGEMENT"
+  ],
+  "region": "central"
+ },
+ {
+  "id": 20,
+  "name": "Mohd Sazali Bin Shafie",
+  "years": 15,
+  "skills": [
+   "BUSINESS PERFORMANCE REVIEW",
+   "MARKET RESEARCH",
+   "BUSINESS MODEL CANVAS"
+  ],
+  "region": "central"
+ },
+ {
+  "id": 21,
+  "name": "Mohd Prasad Bin Hanif",
+  "years": 17,
+  "skills": [
+   "LEADERSHIP & STRATEGIC MANAGEMENT",
+   "SALES, MARKETING & BRANDING",
+   "NEURO-LINGUISTIC PROGRAMMING (NLP) COACHING"
+  ],
+  "region": "central"
+ },
+ {
+  "id": 22,
+  "name": "Zamzana Binti Mohd Arifin",
+  "years": 25,
+  "skills": [
+   "ENTREPRENEURSHIP",
+   "CONFINEMENT CARE",
+   "SPA & BODY THERAPY"
+  ],
+  "region": "central"
+ },
+ {
+  "id": 23,
+  "name": "Mohamad Zamir Bin Ghazali",
+  "years": 15,
+  "skills": [
+   "Agriculture Training & Development",
+   "Human Capital",
+   "Public Speaking"
+  ],
+  "region": "central"
+ },
+ {
+  "id": 24,
+  "name": "Ahmad Baahir Bin Baharudin",
+  "years": 8,
+  "skills": [
+   "Communication skills",
+   "Digital Marketing",
+   "Team Building"
+  ],
+  "region": "northern"
+ },
+ {
+  "id": 25,
+  "name": "Mohd Azad Bin Jasmi",
+  "years": 20,
+  "skills": [
+   "Strategic Planning",
+   "Automotive Business Development",
+   "Marketing, Branding and Organisational Performance"
+  ],
+  "region": "northern"
+ },
+ {
+  "id": 26,
+  "name": "Mohd Jusri Bin Mohd Yusoff",
+  "years": 8,
+  "skills": [
+   "Communication Skills",
+   "Managerial",
+   "Digital Marketing"
+  ],
+  "region": "northern"
+ },
+ {
+  "id": 27,
+  "name": "Mohd Sukor Bin Abdullah",
+  "years": 17,
+  "skills": [
+   "Manufacturing Management",
+   "Costing And Margin",
+   "Marketing And Business Development"
+  ],
+  "region": "northern"
+ },
+ {
+  "id": 28,
+  "name": "Hussaini Bin Zaini",
+  "years": 20,
+  "skills": [
+   "OD Practitioner",
+   "Business Strategies",
+   "Halal Consultant"
+  ],
+  "region": "northern"
+ },
+ {
+  "id": 29,
+  "name": "Darwis Asrul Hadi Bin Daud",
+  "years": 20,
+  "skills": [
+   "Strategic Management",
+   "Financial Management",
+   "Audit & Investigation"
+  ],
+  "region": "northern"
+ },
+ {
+  "id": 30,
+  "name": "Mohd Lizam Bin Abdul Karim",
+  "years": 29,
+  "skills": [
+   "Product Costing/Pricing/Margin/Breakeven",
+   "Business Strategy",
+   "Business Coaching"
+  ],
+  "region": "northern"
+ },
+ {
+  "id": 31,
+  "name": "Abdul Latif Bin Nabibas",
+  "years": 25,
+  "skills": [
+   "Company Development",
+   "Marketing",
+   "Strategy management"
+  ],
+  "region": "northern"
+ },
+ {
+  "id": 32,
+  "name": "Raja Zulkhairil Ikram Bin Raja Adzhar",
+  "years": 15,
+  "skills": [
+   "BUSINESS MODEL CANVAS",
+   "STRATEGIC MANAGEMENT",
+   "TEAM BUILDING /SPORT COACHING"
+  ],
+  "region": "northern"
+ },
+ {
+  "id": 33,
+  "name": "Mohd Faez Bin Mohd Abu Bakar",
+  "years": 12,
+  "skills": [
+   "ENTREPRENEUR DEVELOPMENT",
+   "COACHING, MENTORING & CHARACTER BUILDING",
+   "SOFTSKILLS & ISLAMIC CONTENT IN TEAM BUILDING"
+  ],
+  "region": "northern"
+ },
+ {
+  "id": 34,
+  "name": "Ima Shanaz Binti Wahidin",
+  "years": 14,
+  "skills": [
+   "ENTREPRENEURSHIP",
+   "INFORMATION TECHNOLOGY",
+   "OFFICE MANAGEMENT"
+  ],
+  "region": "northern"
+ },
+ {
+  "id": 35,
+  "name": "Khiriah Binti Ibrahim",
+  "years": 29,
+  "skills": [
+   "INTERPERSONAL SKILLS",
+   "PERSONALITY DEVELOPMENT",
+   "MENTORING"
+  ],
+  "region": "northern"
+ },
+ {
+  "id": 36,
+  "name": "Che Mahdi Bin Idris",
+  "years": 27,
+  "skills": [
+   "Microfinancing",
+   "Management",
+   "Agriculture"
+  ],
+  "region": "northern"
+ },
+ {
+  "id": 37,
+  "name": "Wan Hairul Azzuan Bin Wan Hanudin",
+  "years": 12,
+  "skills": [
+   "DIGITAL MARKETING",
+   "SOCIAL ENTREPRENEURSHIP",
+   "PITCH DECK EXPERT"
+  ],
+  "region": "northern"
+ },
+ {
+  "id": 38,
+  "name": "Muhammad Bin Ab Rashid",
+  "years": 16,
+  "skills": [
+   "MANAGEMENT",
+   "ONLINE MARKETING",
+   "BUSINESS DEVELOPMENT"
+  ],
+  "region": "southern"
+ },
+ {
+  "id": 39,
+  "name": "Mohd Badli Bin Ramli",
+  "years": 12,
+  "skills": [
+   "Product & Services Development",
+   "Start Up & Scaling Up Business",
+   "Branding & Marketing Strategy"
+  ],
+  "region": "southern"
+ },
+ {
+  "id": 40,
+  "name": "Dr. Hjh Jimisiah Binti Jaafar",
+  "years": 34,
+  "skills": [
+   "ENTREPRENEURSHIP",
+   "MANAGEMENT",
+   "EMOTIONAL INTELLIGENCE"
+  ],
+  "region": "southern"
+ },
+ {
+  "id": 41,
+  "name": "Hairul Shah Bin Aziz",
+  "years": 15,
+  "skills": [
+   "BUSINESS COACHING",
+   "RETAIL MANAGEMENT",
+   "BUSINESS STRATEGY"
+  ],
+  "region": "southern"
+ },
+ {
+  "id": 42,
+  "name": "Mohd Azhar Bin M. Arsad",
+  "years": 5,
+  "skills": [
+   "BUSINESS PROCESS IMPROVEMENT",
+   "ENTREPRENEUR MANAGEMENT",
+   "IMMERSIVE TECHNOLOGY CONSULTANT (AR & VR)"
+  ],
+  "region": "southern"
+ },
+ {
+  "id": 43,
+  "name": "Mohd Bazli Bin Othman",
+  "years": 13,
+  "skills": [
+   "STRATEGIC PLANNING & COMMUNICATIONS",
+   "BRAND STRATEGY",
+   "DIGITAL MARKETING"
+  ],
+  "region": "southern"
+ },
+ {
+  "id": 44,
+  "name": "Zuhrah Binti Hj Nadakkavil Alassan",
+  "years": 12,
+  "skills": [
+   "Spa Training, Coaching & Consultation",
+   "STANDARD OPERATING PROCEDURE (SOP)",
+   "ENTREPRENEURSHIP"
+  ],
+  "region": "east_coast"
+ },
+ {
+  "id": 45,
+  "name": "Mohsin Bin Mokhtar S.Z",
+  "years": 10,
+  "skills": [
+   "MICRO-SME ROUTE MAP",
+   "DIGITAL ENTREPRENEURSHIP MARKETING",
+   "FORECAST ACCOUNT/BUSINESS PLAN"
+  ],
+  "region": "east_coast"
+ },
+ {
+  "id": 46,
+  "name": "Mohamad Nizamuddin Bin Abdul Rahim",
+  "years": 28,
+  "skills": [
+   "MARKETING",
+   "ENTREPRENEURSHIP",
+   "LOGISTIC"
+  ],
+  "region": "east_coast"
+ },
+ {
+  "id": 47,
+  "name": "Muhamad Bin Yusof",
+  "years": 10,
+  "skills": [
+   "HUMAN CAPITAL",
+   "STRATEGIC MANAGEMENT",
+   "MARKETING (ONLINE & OFFLINE)"
+  ],
+  "region": "east_coast"
+ },
+ {
+  "id": 48,
+  "name": "Ab Aziz Bin Abu Bakar",
+  "years": 10,
+  "skills": [
+   "MANAGEMENT AND OPERATION",
+   "MEDIA SOCIAL FOR BUSINESS",
+   "MARKET & BUSINESS DEVELOPMENT"
+  ],
+  "region": "east_coast"
+ },
+ {
+  "id": 49,
+  "name": "Nik Zakiah Binti Nik Mohamed Zain",
+  "years": 22,
+  "skills": [
+   "ACCOUNTING & FINANCE",
+   "MARKETING (ONLINE & OFFLINE)",
+   "FINANCIAL & MANAGEMENT FOR PERFOMANCE"
+  ],
+  "region": "east_coast"
+ },
+ {
+  "id": 50,
+  "name": "Dr Tengku Khairi Bin Tengku A Rahman",
+  "years": 28,
+  "skills": [
+   "SMALL BUSINESS MANAGEMENT",
+   "MARKETING",
+   "CUSTOMER EXPERIENCE MANAGEMENT"
+  ],
+  "region": "east_coast"
+ },
+ {
+  "id": 51,
+  "name": "Junaida Binti Abdul Aziz",
+  "years": 12,
+  "skills": [
+   "INTERPERSONAL",
+   "SALES & MARKETING",
+   "COMPUTER"
+  ],
+  "region": "east_coast"
+ },
+ {
+  "id": 52,
+  "name": "Prof Madya Dr. Rozita @ Uji Binti Mohammed, ADK",
+  "years": 25,
+  "skills": [
+   "FINANCE/ISLAMIC FINANCE",
+   "ENTREPRENEURIAL LEADERSHIP",
+   "OPERATIONS MANAGEMENT"
+  ],
+  "region": "sabah"
+ },
+ {
+  "id": 53,
+  "name": "Hendry Charles",
+  "years": 9,
+  "skills": [
+   "Food Processing",
+   "Ginger Plantation",
+   "Business Management"
+  ],
+  "region": "sabah"
+ },
+ {
+  "id": 54,
+  "name": "Surail Bin Abdul Kahar @ Eting",
+  "years": 19,
+  "skills": [
+   "Cost Strategy",
+   "Financial Accounting",
+   "Entrepreneurship/ Corporative"
+  ],
+  "region": "sabah"
+ },
+ {
+  "id": 55,
+  "name": "Anne Binti Sidik",
+  "years": 26,
+  "skills": [
+   "MARKETING/MARKETING APPS/ ICT",
+   "BUSINESS PLAN /START UP",
+   "DIAGNOSING & MEASURING BUSINESS PERFORMANCE"
+  ],
+  "region": "sabah"
+ },
+ {
+  "id": 56,
+  "name": "Aminah Binti Ibrahim @ Azura",
+  "years": 18,
+  "skills": [
+   "Financial Management",
+   "Strategic Management",
+   "Services Industry"
+  ],
+  "region": "sabah"
+ },
+ {
+  "id": 57,
+  "name": "Noorizan Binti Elias",
+  "years": 20,
+  "skills": [
+   "Business Development/ Operation",
+   "Account Management/ Marketing",
+   "Certification (Halal & Mesti) & Food Processing"
+  ],
+  "region": "sabah"
+ },
+ {
+  "id": 58,
+  "name": "Kuspa Arina Binti Mohamad Bohari",
+  "years": 24,
+  "skills": [
+   "Communications & Interpersonal Skills",
+   "Marketing & Promotions Skills",
+   "Trainer"
+  ],
+  "region": "sarawak"
+ },
+ {
+  "id": 59,
+  "name": "Mohammad Hafidz Bin Rohani",
+  "years": 13,
+  "skills": [
+   "Communications & Interpersonal Skills",
+   "Marketing & Promotions Skills",
+   "Trainer"
+  ],
+  "region": "sarawak"
+ },
+ {
+  "id": 60,
+  "name": "Bakhtiar Bin Sabri",
+  "years": 30,
+  "skills": [
+   "Marketing",
+   "Stock Market",
+   "Retail & Food Beverages"
+  ],
+  "region": "sarawak"
+ },
+ {
+  "id": 61,
+  "name": "Liza Anak Ijam",
+  "years": 6,
+  "skills": [
+   "Entrepreneurship",
+   "Business Planning",
+   "Communication Skills"
+  ],
+  "region": "sarawak"
+ },
+ {
+  "id": 62,
+  "name": "Dayang Sophia Binti Abang Taha",
+  "years": 22,
+  "skills": [
+   "Business Management",
+   "Industrial Consultancy & Agriculture",
+   "Oem/ Odm Cosmetic & Food Manufacturing"
+  ],
+  "region": "sarawak"
+ },
+ {
+  "id": 63,
+  "name": "Nurulisa Binti Poli",
+  "years": 10,
+  "skills": [
+   "Employee Empowerment & Engagement",
+   "Mind Shift For Business Excellence",
+   "Character And Personality Development For Success"
+  ],
+  "region": "sarawak"
+ }
+]
