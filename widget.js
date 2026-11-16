@@ -31,9 +31,18 @@
   const field = (label, control, cls = '') => h('label', { class: ('f ' + cls).trim() }, h('span', {}, label), control);
   const inline = t => t.split(/\*\*(.+?)\*\*/g).map((s, i) => i % 2 ? h('strong', {}, s) : s);
   const md = text => {
-    const out = h('div', { class: 'md' }); let list = null;
+    const out = h('div', { class: 'md' }); let list = null, tbl = null;
     for (const raw of text.split('\n')) {
-      const line = raw.trim(); if (!line) { list = null; continue; }
+      const line = raw.trim(); if (!line) { list = tbl = null; continue; }
+      // markdown table row "| a | b |"; the "|---|---|" separator turns the row above it into a header
+      if (/^\|.*\|$/.test(line)) {
+        list = null;
+        const cells = line.slice(1, -1).split('|').map(c => c.trim());
+        if (cells.every(c => /^:?-{2,}:?$/.test(c))) { tbl?.querySelectorAll('tr:first-child td').forEach(td => td.replaceWith(h('th', {}, ...td.childNodes))); continue; }
+        if (!tbl) { tbl = h('table'); out.append(h('div', { class: 'tbl' }, tbl)); }
+        tbl.append(h('tr', {}, cells.map(c => h('td', {}, c.split(/<br\s*\/?>/i).map((p, i) => [i ? h('br') : null, inline(p.trim())]))))); continue;
+      }
+      tbl = null;
       const li = line.match(/^(?:[-*•]|\d+[.)])\s+(.*)/);
       if (li) { const tag = /^\d/.test(line) ? 'ol' : 'ul'; if (!list || list.tagName.toLowerCase() !== tag) { list = h(tag); out.append(list); } list.append(h('li', {}, inline(li[1]))); }
       else { list = null; out.append(h('p', {}, inline(line.replace(/^#+\s*/, '')))); }
@@ -92,7 +101,9 @@
     @keyframes pulse{50%{opacity:.45}}
     .chat{display:none;flex-direction:column;height:min(420px,60vh);border:1px solid #e3dbd0;background:#fff}
     .log{flex:1;overflow:auto;padding:16px;scrollbar-width:thin;scrollbar-color:#b69562 #efe9e3}
-    .msg{max-width:min(78ch,86%);padding:8px 14px;margin:0 0 10px}
+    .msg{max-width:min(78ch,86%);min-width:0;padding:8px 14px;margin:0 0 10px;overflow-wrap:anywhere}
+    .md .tbl{max-width:100%;overflow-x:auto;margin:6px 0}.md table{border-collapse:collapse;width:100%;font-size:12.5px;line-height:1.4}
+    .md th,.md td{padding:4px 7px;border:1px solid #d9cfbf;text-align:left;vertical-align:top;overflow-wrap:break-word}.md th{background:#e4dbcf;color:#013238;font-weight:600}
     .msg.a{background:#efe9e3}.msg.me{background:#013238;color:#fff;margin-left:auto}
     .md p{margin:0 0 6px}.md>:last-child{margin-bottom:0}.md ul,.md ol{margin:0 0 6px;padding-left:20px}
     .dots{display:inline-flex;gap:4px;padding:4px 0}.dots i{width:6px;height:6px;border-radius:50%;background:#8a6a30;animation:pulse 1s infinite}.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
@@ -381,6 +392,9 @@
   {
     const host = h('div', { id: 'insken-chat' });
     document.body.append(host);
+    // the theme's smooth-scroll script cancels every wheel event and scrolls the page itself; it can't see the
+    // chat log inside the shadow root, so keep wheel events here and let the browser scroll the log natively
+    host.addEventListener('wheel', e => e.stopPropagation(), { passive: true });
     const root = host.attachShadow({ mode: 'open' });
     root.append(h('style', {}, CSS), h('style', {}, `
       :host{position:fixed;right:20px;bottom:100px;z-index:99999;display:block;background:none;border:0;padding:0}
